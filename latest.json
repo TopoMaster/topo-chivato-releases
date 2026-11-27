@@ -1,0 +1,19 @@
+{
+  "version": "0.4.0",
+  "date": "2026-11-27",
+  "minVersion": "0.0.0",
+  "notes": [
+    "Diseño nuevo estilo app de exchange: inicio con tu cuenta del simulador, accesos rápidos, mercado y señales activas",
+    "Perfil propio: alias, avatar y experiencia, con menú de trading, notificaciones, alertas y actualizaciones",
+    "Notificaciones del sistema LBT (órdenes límite, entradas, TP y cierres), del simulador y alertas de precio, con centro de avisos, sonido, vibración y horas de silencio",
+    "Botones Long y Short y alerta de precio en cada gráfico; el ticket del simulador se abre en una hoja",
+    "Windows: sigue avisando desde la bandeja al cerrar la ventana y puede abrirse al iniciar Windows",
+    "La app comprueba sola si hay versión nueva y te avisa (obligatoria cuando cambie la configuración del indicador o se añadan monedas)"
+  ],
+  "downloads": {
+    "android": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.4.0/TopoChivato-0.4.0.apk",
+    "windows": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.4.0/TopoChivato-Setup-0.4.0.exe",
+    "portable": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.4.0/TopoChivato-0.4.0-portable.exe"
+  },
+  "page": "https://github.com/TopoMaster/topo-chivato-releases/releases/tag/v0.4.0"
+}
