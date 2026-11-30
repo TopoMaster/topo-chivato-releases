@@ -16,8 +16,14 @@ App del **sistema LBT (Liquidity BOS Trader)**: mercados de criptomonedas y acci
 
 La app comprueba sola si hay versión nueva (al abrirla y cada 6 horas) leyendo [`latest.json`](latest.json):
 
-- Si hay versión nueva, te avisa y te deja descargarla.
+- Si hay versión nueva, te avisa y la instalas con un toque: en Android se descarga dentro de la app, se comprueba que es la publicada (huella SHA-256) y se abre el instalador; en Windows (versión instalada) se descarga, se verifica y se instala al reiniciar.
 - Si la versión trae cambios del sistema (configuración del indicador por moneda y temporalidad o monedas nuevas), la actualización es **obligatoria**: sin ella, las señales de tu app podrían no coincidir con las del indicador y las del bot de Telegram.
+
+## Segundo plano
+
+- **Android:** sigue vigilando con la app cerrada (notificación fija «Vigilando», que se puede detener) y arranca sola al encender el móvil. En Xiaomi / HyperOS activa «Inicio automático» y el ahorro de batería en «Sin restricciones».
+- **Windows:** arranca con Windows en la bandeja y sigue avisando con la ventana cerrada.
+- En segundo plano no mantiene la conexión en directo: repasa cada minuto lo que haga falta, así que gasta muy pocos datos.
 
 ## Aviso
 
