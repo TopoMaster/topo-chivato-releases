@@ -1,19 +1,24 @@
 {
-  "version": "0.4.0",
-  "date": "2026-11-27",
+  "version": "0.7.0",
+  "date": "2026-12-08",
   "minVersion": "0.0.0",
   "notes": [
-    "Diseño nuevo estilo app de exchange: inicio con tu cuenta del simulador, accesos rápidos, mercado y señales activas",
-    "Perfil propio: alias, avatar y experiencia, con menú de trading, notificaciones, alertas y actualizaciones",
-    "Notificaciones del sistema LBT (órdenes límite, entradas, TP y cierres), del simulador y alertas de precio, con centro de avisos, sonido, vibración y horas de silencio",
-    "Botones Long y Short y alerta de precio en cada gráfico; el ticket del simulador se abre en una hoja",
-    "Windows: sigue avisando desde la bandeja al cerrar la ventana y puede abrirse al iniciar Windows",
-    "La app comprueba sola si hay versión nueva y te avisa (obligatoria cuando cambie la configuración del indicador o se añadan monedas)"
+    "Nueva estación de gráficos tipo TradingView: buscador de cripto, acciones y materias primas de Binance, dibujos, indicadores y hasta 4 gráficos a la vez",
+    "El indicador LBT en todas las temporalidades: 5m, 15m, 1H, 4H, 1D, 1S y 1M; eliges las del sistema en Ajustes → Datos",
+    "El sistema se calcula con el historial completo de Binance (o con la ventana de TradingView, a elegir)",
+    "Operar en Bitunix (futuros) con tu clave de API, guardada cifrada en tu dispositivo: ticket con confirmación y posiciones dibujadas en el gráfico",
+    "Modo automático opcional (apagado por defecto) con límites de toda la cuenta: margen, apalancamiento, operaciones a la vez y al día, % del saldo en margen y pérdida máxima del día; botón «Parar todo»",
+    "Sigue funcionando en segundo plano (Android con la app cerrada, Windows en la bandeja) y se actualiza con un toque"
   ],
   "downloads": {
-    "android": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.4.0/TopoChivato-0.4.0.apk",
-    "windows": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.4.0/TopoChivato-Setup-0.4.0.exe",
-    "portable": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.4.0/TopoChivato-0.4.0-portable.exe"
+    "android": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.7.0/TopoChivato-0.7.0.apk",
+    "windows": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.7.0/TopoChivato-Setup-0.7.0.exe",
+    "portable": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.7.0/TopoChivato-0.7.0-portable.exe"
   },
-  "page": "https://github.com/TopoMaster/topo-chivato-releases/releases/tag/v0.4.0"
+  "sha256": {
+    "android": "afc987ff5d13a8adc0bb19f611618e2706365437802fe90eadb0d5c3d8d7ce93",
+    "windows": "81628f0bdc3a0df4762ee5198ecb602717ac631cad9430932f77ebdc1a750179",
+    "portable": "3f329e429c9c0ab613c68cca861a5a391e25242346a258fd197d04e6bc6559f2"
+  },
+  "page": "https://github.com/TopoMaster/topo-chivato-releases/releases/tag/v0.7.0"
 }
