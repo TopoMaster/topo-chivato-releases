@@ -1,24 +1,21 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "date": "2026-12-08",
   "minVersion": "0.0.0",
   "notes": [
-    "Nueva estación de gráficos tipo TradingView: buscador de cripto, acciones y materias primas de Binance, dibujos, indicadores y hasta 4 gráficos a la vez",
-    "El indicador LBT en todas las temporalidades: 5m, 15m, 1H, 4H, 1D, 1S y 1M; eliges las del sistema en Ajustes → Datos",
-    "El sistema se calcula con el historial completo de Binance (o con la ventana de TradingView, a elegir)",
-    "Operar en Bitunix (futuros) con tu clave de API, guardada cifrada en tu dispositivo: ticket con confirmación y posiciones dibujadas en el gráfico",
-    "Modo automático opcional (apagado por defecto) con límites de toda la cuenta: margen, apalancamiento, operaciones a la vez y al día, % del saldo en margen y pérdida máxima del día; botón «Parar todo»",
-    "Sigue funcionando en segundo plano (Android con la app cerrada, Windows en la bandeja) y se actualiza con un toque"
+    "Bitunix automático: las operaciones a la vez, las del día y la pérdida máxima del día crecen con el saldo (3, 6 y 25 € por cada 250 €, configurable; nunca más del 40 % del saldo en margen)",
+    "El automático opera los gráficos ✅ y ⚠️ de las 9 monedas",
+    "Con el historial completo, el gráfico, los avisos y el automático usan la misma ventana que TradingView y el bot; el probador y Rendimiento siguen con todo el historial"
   ],
   "downloads": {
-    "android": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.7.0/TopoChivato-0.7.0.apk",
-    "windows": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.7.0/TopoChivato-Setup-0.7.0.exe",
-    "portable": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.7.0/TopoChivato-0.7.0-portable.exe"
+    "android": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.7.1/TopoChivato-0.7.1.apk",
+    "windows": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.7.1/TopoChivato-Setup-0.7.1.exe",
+    "portable": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.7.1/TopoChivato-0.7.1-portable.exe"
   },
   "sha256": {
-    "android": "afc987ff5d13a8adc0bb19f611618e2706365437802fe90eadb0d5c3d8d7ce93",
-    "windows": "81628f0bdc3a0df4762ee5198ecb602717ac631cad9430932f77ebdc1a750179",
-    "portable": "3f329e429c9c0ab613c68cca861a5a391e25242346a258fd197d04e6bc6559f2"
+    "android": "b5cbf69784dd981a2db0d304826e4cfdc73e2f49f857ae847dd69426867af446",
+    "windows": "c4f9bfd9fae7d5f68ff1f84d8120c965ecf20b08f173d010a9c93f566353f2e1",
+    "portable": "8d1a7f4ec2d7e6d30d3a8bd208d99efd50c9b45461bcbdd33faa3662b12e08ec"
   },
-  "page": "https://github.com/TopoMaster/topo-chivato-releases/releases/tag/v0.7.0"
+  "page": "https://github.com/TopoMaster/topo-chivato-releases/releases/tag/v0.7.1"
 }
