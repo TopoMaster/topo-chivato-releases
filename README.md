@@ -1,6 +1,6 @@
 # Topo Chivato · descargas
 
-App del **sistema LBT (Liquidity BOS Trader)**: mercados de criptomonedas y acciones en directo, el indicador entero dibujado en los gráficos, las señales del sistema, un simulador con dinero ficticio para unirte a sus operaciones, notificaciones y alertas de precio.
+App del **sistema LBT (Liquidity BOS Trader)**: mercados de criptomonedas y acciones en directo, el indicador entero dibujado en los gráficos, las señales del sistema, un simulador con dinero ficticio para unirte a sus operaciones, notificaciones y alertas de precio. Opcionalmente, operar con tu cuenta de futuros de **Bitunix** (a mano o en automático).
 
 ## Descargar
 
@@ -25,8 +25,17 @@ La app comprueba sola si hay versión nueva (al abrirla y cada 6 horas) leyendo 
 - **Windows:** arranca con Windows en la bandeja y sigue avisando con la ventana cerrada.
 - En segundo plano no mantiene la conexión en directo: repasa cada minuto lo que haga falta, así que gasta muy pocos datos.
 
+## Operar en Bitunix (opcional)
+
+Solo en la app de Windows y en la de Android (Ajustes → Bitunix).
+
+- **Claves:** crea en Bitunix una clave API **solo con permiso de operar futuros**, sin retiradas ni transferencias, y a ser posible limitada a tu IP. La app la guarda cifrada en el dispositivo (Windows: cifrado del sistema; Android: almacén de claves de Android) y solo la usa para firmar las peticiones a Bitunix. La app bloquea además cualquier petición de retirada o transferencia.
+- **A mano:** ticket de compra y venta, o una posición dibujada en el gráfico, siempre con una hoja de confirmación antes de enviar la orden.
+- **Automático** (apagado por defecto, se activa escribiendo ACTIVAR): sigue las señales nuevas de los gráficos operables del sistema con orden límite, stop en Bitunix, TP parciales, stop al punto de entrada y cierre cuando el sistema cierra. Con límites configurables para toda la cuenta: margen por operación, apalancamiento máximo (cortas y largas), operaciones abiertas a la vez, operaciones nuevas al día, % del saldo en margen, pérdida máxima del día y saldo mínimo. «Parar todo» lo apaga y cancela las órdenes (y, si quieres, cierra las posiciones).
+- Actívalo en un solo aparato, y deja la app abierta o en segundo plano.
+
 ## Aviso
 
-Las señales vienen de un sistema en prueba, con fines educativos. **No es asesoramiento financiero**: cada uno decide y opera bajo su responsabilidad. El simulador usa dinero ficticio. Tus datos (perfil, simulador, alertas) se guardan solo en tu dispositivo.
+Las señales vienen de un sistema en prueba, con fines educativos. **No es asesoramiento financiero**: cada uno decide y opera bajo su responsabilidad. El simulador usa dinero ficticio. Operar con dinero real en Bitunix es decisión y riesgo de cada uno: puedes perder dinero. Tus datos (perfil, simulador, alertas y claves de Bitunix) se guardan solo en tu dispositivo.
 
 Este repositorio solo contiene las descargas. Datos de mercado: Binance, CoinGecko, alternative.me, OKX y DefiLlama. Gráficos: [TradingView Lightweight Charts](https://www.tradingview.com/lightweight-charts/) (Apache 2.0).
