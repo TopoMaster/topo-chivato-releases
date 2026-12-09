@@ -1,22 +1,22 @@
 {
-  "version": "0.7.2",
+  "version": "0.8.0",
   "date": "2026-12-09",
-  "minVersion": "0.0.0",
+  "minVersion": "0.8.0",
   "notes": [
-    "Veredicto más fiel: un gráfico es operable con factor de beneficio ≥ 1,3 y ganando en al menos la mitad de los años (probado año a año: lo operable ganó +0,10R por operación el año siguiente). Pasan a operables BTC 4H, BTC 1D, SOL 4H, AVAX 4H y DOT 4H",
-    "El probador explica por qué cada gráfico es operable o está en observación, con el resultado por año y la ganadora y perdedora media",
-    "Rendimiento con media por operación, años en positivo y aciertos de cada gráfico",
-    "Señales abiertas: si el stop ya asegura beneficio y, si entras ahora, cuánto queda hasta el TP y el stop, con aviso de entrada tardía"
+    "Monedas nuevas: NEAR, SOPH, ALLO, BEAT y BILL (perfil General)",
+    "1H: el mismo perfil para todas las monedas (sin EMA 200, BE en TP2, filtro del pool máximo, reparto 10/20/30/40); ETH 1H sin filtro del pool. Medido año a año fuera de muestra: +235R frente a +78R de antes",
+    "Pasan a operables en 1H: XRP, AVAX, DOT y NEAR",
+    "Bitunix automático: las monedas con menos de 2 años de historial (HYPE, SOPH, ALLO, BEAT y BILL) solo avisan; se puede cambiar en Configurar"
   ],
   "downloads": {
-    "android": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.7.2/TopoChivato-0.7.2.apk",
-    "windows": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.7.2/TopoChivato-Setup-0.7.2.exe",
-    "portable": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.7.2/TopoChivato-0.7.2-portable.exe"
+    "android": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.8.0/TopoChivato-0.8.0.apk",
+    "windows": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.8.0/TopoChivato-Setup-0.8.0.exe",
+    "portable": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.8.0/TopoChivato-0.8.0-portable.exe"
   },
   "sha256": {
-    "android": "41aaf5979440749e847bf122f7b1739e0ee0aa74b313561480f72454319cd66d",
-    "windows": "e72b9481ea710aa8ca541064c9088637e321a142e5921f26d6cd3a6e7592f56b",
-    "portable": "8a2383c7ec809d0eebc5eca06631534e461cd0b75296e5e06cde3866ba755341"
+    "android": "ad1c5430601e84af43337dccbee29807a3ce98299c9c7ad64e8feca23e6e23b1",
+    "windows": "e607c2775c436e61a751e1e7270b0e6dd9b03ef0c5cf36152260b95323a51f1c",
+    "portable": "067b722fd3f23bac7ff75536b9df366c9be10d8638fb82489a4f2879c4cbb522"
   },
-  "page": "https://github.com/TopoMaster/topo-chivato-releases/releases/tag/v0.7.2"
+  "page": "https://github.com/TopoMaster/topo-chivato-releases/releases/tag/v0.8.0"
 }
