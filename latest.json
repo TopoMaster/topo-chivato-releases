@@ -1,25 +1,24 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "date": "2026-12-10",
   "minVersion": "0.10.0",
   "notes": [
-    "La app va por páginas: Panel, Gráfico, Señales, Simulador, Rendimiento, Mapa y Bitunix",
-    "Señales más completas: niveles, escalera de TP, backtest y últimas operaciones de cada una",
-    "Simulador configurable: comisiones, deslizamiento, funding, apalancamiento y tamaño fijo, en % del saldo o por riesgo",
-    "Edita el stop y el TP de tus posiciones, cierra una parte y mueve tus órdenes límite",
-    "Rendimiento en su propia página: curva y caída, por año, mes a mes y por gráfico",
-    "Tutorial guiado y más ajustes: página al abrir, tamaño del texto, colores para daltonismo y tarjetas del panel",
-    "Bot de Telegram en directo: avisa al momento de la entrada, los TP y el stop"
+    "Señales en directo: entrada, TP y stop al momento, también en la app abierta",
+    "Al abrir, enseña lo último guardado y se pone al día sin dejar la pantalla vacía",
+    "Avisos del móvil: comprobación de permisos, canales, batería e inicio automático",
+    "Bitunix: si una señal nueva releva a la abierta, cierra y entra al momento; no entra tarde si la orden ya se llenó",
+    "Windows: la portable se actualiza sola y la versión nueva cierra la anterior",
+    "Diseño más cuidado"
   ],
   "downloads": {
-    "android": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.11.0/TopoChivato-0.11.0.apk",
-    "windows": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.11.0/TopoChivato-Setup-0.11.0.exe",
-    "portable": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.11.0/TopoChivato-0.11.0-portable.exe"
+    "android": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.12.0/TopoChivato-0.12.0.apk",
+    "windows": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.12.0/TopoChivato-Setup-0.12.0.exe",
+    "portable": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.12.0/TopoChivato-0.12.0-portable.exe"
   },
   "sha256": {
-    "android": "e10a509b06e9046db6ceec3edda87fd08094d73efcf412cae8a58a1314c2769b",
-    "windows": "de61dd7616c421b5849c0d4dc87975be21ae1b743d8720e787676e9c9a09b49a",
-    "portable": "50e391e572a3ada86340c5a568486930b337c370acbcca54c353b2a2ffead255"
+    "android": "4abf86de69ec820a10c9a392a602aaa70212858a04cf91201e7963119d61290f",
+    "windows": "c479bebc4e027c9e52bcf1b61e7b4cb6a2c0f14d56f590d51d07b2fe9d7d030d",
+    "portable": "032867a4d228824515ced42e9f01c081b0a43a8576ce5a92fd0be3938e0791bc"
   },
-  "page": "https://github.com/TopoMaster/topo-chivato-releases/releases/tag/v0.11.0"
+  "page": "https://github.com/TopoMaster/topo-chivato-releases/releases/tag/v0.12.0"
 }
