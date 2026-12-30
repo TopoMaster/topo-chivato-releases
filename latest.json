@@ -1,21 +1,26 @@
 {
-  "version": "0.13.0",
-  "date": "2026-12-12",
-  "minVersion": "0.13.0",
+  "version": "0.14.0",
+  "date": "2026-12-30",
+  "minVersion": "0.14.0",
   "notes": [
-    "Seis monedas nuevas: FET, DOGE, AAVE, 1000PEPE, WLD y SUI",
-    "El automático de Bitunix opera ahora solo los gráficos ✅; si quieres seguir operando también los ⚠, actívalo en Configurar",
-    "Arreglado el simulador, que a veces cerraba operaciones que el indicador mantenía"
+    "Cuentas corregidas: muchas salidas por señal contraria se apuntaban a un precio que ya no existía. Los resultados bajan: ahora son los que se podían conseguir",
+    "Quedan 15 gráficos operables de 60 (antes 34): habrá menos señales ✅ y el automático de Bitunix entrará en menos",
+    "Simulador con modos: Exigente (el de serie, pocas operaciones y con más confirmaciones), Prudente, Sin filtros o A medida",
+    "Nueva sección Seguimiento: vigila una operación sin meterla en el simulador",
+    "Análisis de mercados: acciones, índices, materias primas, divisas, geopolítica y Polymarket",
+    "Cada sección tiene su submenú",
+    "Automático de Bitunix más seguro: comprueba cada orden, stop y cierre, no envía nada dos veces, no toca lo que abras a mano y la primera vez repasa lo que dejó la versión anterior",
+    "A prueba en el simulador: 4H corto, operaciones de menos días (apagado de serie)"
   ],
   "downloads": {
-    "android": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.13.0/TopoChivato-0.13.0.apk",
-    "windows": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.13.0/TopoChivato-Setup-0.13.0.exe",
-    "portable": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.13.0/TopoChivato-0.13.0-portable.exe"
+    "android": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.14.0/TopoChivato-0.14.0.apk",
+    "windows": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.14.0/TopoChivato-Setup-0.14.0.exe",
+    "portable": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.14.0/TopoChivato-0.14.0-portable.exe"
   },
   "sha256": {
-    "android": "d1cd3a507bd5877c2f86badb6821d59718e392b8267857f3fee6204e3cbbc8af",
-    "windows": "872bf9ed44f372089ad93a2541129aba7ba04b54dacba3d85136823a287f9cf2",
-    "portable": "9f7bf078c07186000bd5d0fae72ec13cfc692c145748ff15d312922216910d10"
+    "android": "11a2a189f404a42ac81261a016a27444f350f607345b1da2cae2277c53b9b53e",
+    "windows": "7c0639e51d1ff6191ff23932b814ef007295c8a2e02ae3f5b0c5e250cb5b4b29",
+    "portable": "447def3f5a2d4f997d30a8ee268417753172c123fab7c188013f0947b78fd396"
   },
-  "page": "https://github.com/TopoMaster/topo-chivato-releases/releases/tag/v0.13.0"
+  "page": "https://github.com/TopoMaster/topo-chivato-releases/releases/tag/v0.14.0"
 }
