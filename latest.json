@@ -3,7 +3,16 @@
   "date": "2027-01-01",
   "minVersion": "0.15.0",
   "notes": [
-    "Señales con cuatro reglas: solo valen las de 1H y 4H con Bitcoin a favor, que no salgan en domingo ni en lunes, con el mercado tranquilo y en el lado bueno del precio medio de la semana. Las demás salen en gris, sin aviso\nSalida nueva: 25 % en el primer objetivo y el stop pasa a la entrada, 75 % en el último y cierre a las 120 velas. Lo que ya tengas abierto termina con su salida de antes\nCuántica: hasta dónde puede llegar cada moneda, qué suele pasar si Bitcoin se mueve y un chat que contesta con los datos de la app\nAnaliza esta moneda: pídeselo al chat de Cuántica o pulsa Analizar en el gráfico. Te dice en qué momento está, qué puede pasar en 7 y 30 días y qué vigilar\nAcciones, Operar: planea tu operación en acciones, oro o petróleo con las probabilidades delante. Aquí no hay señales: las probamos y pierden\nTodo en porcentaje y en euros. Las R siguen en Ajustes, Unidades\nSimulador: hasta 20 operaciones pequeñas a la vez, con el 0,5 % de la cuenta en riesgo en cada una\nBitunix: el automático queda en pausa al actualizar y quita sus órdenes de entrada pendientes. Tus posiciones siguen con su stop y sus objetivos\nSimulador, Bots: bots de práctica como los de Bitget, rejilla y martingala, en 5 minutos, 15 minutos y 1 hora. Con lo que dieron en la prueba delante: de media pierden\nContacto: escribe al creador desde la app. El buzón se abre en unos días: mientras, tu mensaje se queda guardado y la app te avisa"
+    "Señales con cuatro reglas: solo valen las de 1H y 4H con Bitcoin a favor, que no salgan en domingo ni en lunes, con el mercado tranquilo y en el lado bueno del precio medio de la semana. Las demás salen en gris, sin aviso",
+    "Salida nueva: 25 % en el primer objetivo y el stop pasa a la entrada, 75 % en el último y cierre a las 120 velas. Lo que ya tengas abierto termina con su salida de antes",
+    "Cuántica: hasta dónde puede llegar cada moneda, qué suele pasar si Bitcoin se mueve y un chat que contesta con los datos de la app",
+    "Analiza esta moneda: pídeselo al chat de Cuántica o pulsa Analizar en el gráfico. Te dice en qué momento está, qué puede pasar en 7 y 30 días y qué vigilar",
+    "Acciones, Operar: planea tu operación en acciones, oro o petróleo con las probabilidades delante. Aquí no hay señales: las probamos y pierden",
+    "Todo en porcentaje y en euros. Las R siguen en Ajustes, Unidades",
+    "Simulador: hasta 20 operaciones pequeñas a la vez, con el 0,5 % de la cuenta en riesgo en cada una",
+    "Bitunix: el automático queda en pausa al actualizar y quita sus órdenes de entrada pendientes. Tus posiciones siguen con su stop y sus objetivos",
+    "Simulador, Bots: bots de práctica como los de Bitget, rejilla y martingala, en 5 minutos, 15 minutos y 1 hora. Con lo que dieron en la prueba delante: de media pierden",
+    "Contacto: escribe al creador desde la app. El buzón se abre en unos días: mientras, tu mensaje se queda guardado y la app te avisa"
   ],
   "downloads": {
     "android": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.15.0/TopoChivato-0.15.0.apk",
