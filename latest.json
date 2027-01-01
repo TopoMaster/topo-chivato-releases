@@ -1,26 +1,19 @@
 {
-  "version": "0.14.0",
-  "date": "2026-12-30",
-  "minVersion": "0.14.0",
+  "version": "0.15.0",
+  "date": "2027-01-01",
+  "minVersion": "0.15.0",
   "notes": [
-    "Cuentas corregidas: muchas salidas por señal contraria se apuntaban a un precio que ya no existía. Los resultados bajan: ahora son los que se podían conseguir",
-    "Quedan 15 gráficos operables de 60 (antes 34): habrá menos señales ✅ y el automático de Bitunix entrará en menos",
-    "Simulador con modos: Exigente (el de serie, pocas operaciones y con más confirmaciones), Prudente, Sin filtros o A medida",
-    "Nueva sección Seguimiento: vigila una operación sin meterla en el simulador",
-    "Análisis de mercados: acciones, índices, materias primas, divisas, geopolítica y Polymarket",
-    "Cada sección tiene su submenú",
-    "Automático de Bitunix más seguro: comprueba cada orden, stop y cierre, no envía nada dos veces, no toca lo que abras a mano y la primera vez repasa lo que dejó la versión anterior",
-    "A prueba en el simulador: 4H corto, operaciones de menos días (apagado de serie)"
+    "Señales con cuatro reglas: solo valen las de 1H y 4H con Bitcoin a favor, que no salgan en domingo ni en lunes, con el mercado tranquilo y en el lado bueno del precio medio de la semana. Las demás salen en gris, sin aviso\nSalida nueva: 25 % en el primer objetivo y el stop pasa a la entrada, 75 % en el último y cierre a las 120 velas. Lo que ya tengas abierto termina con su salida de antes\nCuántica: hasta dónde puede llegar cada moneda, qué suele pasar si Bitcoin se mueve y un chat que contesta con los datos de la app\nAnaliza esta moneda: pídeselo al chat de Cuántica o pulsa Analizar en el gráfico. Te dice en qué momento está, qué puede pasar en 7 y 30 días y qué vigilar\nAcciones, Operar: planea tu operación en acciones, oro o petróleo con las probabilidades delante. Aquí no hay señales: las probamos y pierden\nTodo en porcentaje y en euros. Las R siguen en Ajustes, Unidades\nSimulador: hasta 20 operaciones pequeñas a la vez, con el 0,5 % de la cuenta en riesgo en cada una\nBitunix: el automático queda en pausa al actualizar y quita sus órdenes de entrada pendientes. Tus posiciones siguen con su stop y sus objetivos\nSimulador, Bots: bots de práctica como los de Bitget, rejilla y martingala, en 5 minutos, 15 minutos y 1 hora. Con lo que dieron en la prueba delante: de media pierden\nContacto: escribe al creador desde la app. El buzón se abre en unos días: mientras, tu mensaje se queda guardado y la app te avisa"
   ],
   "downloads": {
-    "android": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.14.0/TopoChivato-0.14.0.apk",
-    "windows": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.14.0/TopoChivato-Setup-0.14.0.exe",
-    "portable": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.14.0/TopoChivato-0.14.0-portable.exe"
+    "android": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.15.0/TopoChivato-0.15.0.apk",
+    "windows": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.15.0/TopoChivato-Setup-0.15.0.exe",
+    "portable": "https://github.com/TopoMaster/topo-chivato-releases/releases/download/v0.15.0/TopoChivato-0.15.0-portable.exe"
   },
   "sha256": {
-    "android": "11a2a189f404a42ac81261a016a27444f350f607345b1da2cae2277c53b9b53e",
-    "windows": "7c0639e51d1ff6191ff23932b814ef007295c8a2e02ae3f5b0c5e250cb5b4b29",
-    "portable": "447def3f5a2d4f997d30a8ee268417753172c123fab7c188013f0947b78fd396"
+    "android": "cae3bdc4c425072dc127f7b328c7c11df5d796677da14039d59bb376e64a8803",
+    "windows": "1affe04be64a926121b05d22270db00d0e27c2645aa9a77f02c970574344f0e4",
+    "portable": "56aa41c47b62d373e9844c7cdba1db2460b777d8fa4a5e19d9a819ae1ac63cb9"
   },
-  "page": "https://github.com/TopoMaster/topo-chivato-releases/releases/tag/v0.14.0"
+  "page": "https://github.com/TopoMaster/topo-chivato-releases/releases/tag/v0.15.0"
 }
